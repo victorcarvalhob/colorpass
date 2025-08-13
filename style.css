@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #9867F9, #FF7664);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.form-box {
+    background: #F2F2F2;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.logo {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #592899;
+    margin-bottom: 10px;
+}
+
+.logo span {
+    color: #FFD500;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #38363b;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: #38363b;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    outline: none;
+    background: #FFF;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #9867F9;
+    box-shadow: 0 0 8px #9867F9;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    font-size: 14.4px;
+    color: #9867F9;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.forgot:hover{
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    background: #9867F9;
+    color: #FFF;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #FF7664;
+}
+
+.switch {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.switch a {
+    color: #9867F9;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px)}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Responsividade */
+@media (max-width:500px) {
+    .form-box {
+        padding: 20px;
+    }
+}
